@@ -1,0 +1,34 @@
+{"key":"bunpou","ja":"文法","mondai":[
+{"id":"1","ja":"問題1","instr":"つぎの文の（　　）に入れるのに最もよいものを、１・２・３・４から一つ選びなさい。","instrVi":"Chọn từ/cụm thích hợp nhất điền vào chỗ trống.","items":[
+{"n":1,"q":"駅に着いた（　　）、雨が強く降り出した。","o":["とたん","あいだ","うちに","までに"],"a":1,"vi":"Vừa đến ga thì mưa bắt đầu đổ mạnh.","ex":"**V た + とたん（に）**: vừa ~ thì ngay lập tức (điều bất ngờ xảy ra).\n• あいだ: trong suốt • うちに: trong lúc còn • までに: trước khi"},
+{"n":2,"q":"健康の（　　）、毎朝30分走ることにしている。","o":["ように","ために","せいで","おかげで"],"a":2,"vi":"Vì sức khoẻ, mỗi sáng tôi chạy 30 phút.","ex":"**N のために**: vì (mục đích). 健康のために ✓.\n• ように đi với động từ (健康になるように).\n• せいで / おかげで: nguyên nhân – không hợp."},
+{"n":3,"q":"彼の話が本当（　　）、まだわからない。","o":["ようだ","らしい","かどうか","かもしれない"],"a":3,"vi":"Chưa biết chuyện anh ấy nói có thật hay không.","ex":"**～かどうか（わからない）**: có ~ hay không (câu hỏi lồng Có/Không) ✓."},
+{"n":4,"q":"彼は何も知らない（　　）、何でも知っているように話す。","o":["ために","うえに","ように","くせに"],"a":4,"vi":"Anh ta chẳng biết gì mà cứ nói như cái gì cũng biết.","ex":"**～くせに**: vậy mà, thế mà (chê trách, bất mãn).\n• うえに: hơn nữa • ために: vì"},
+{"n":5,"q":"先生に（　　）辞書を、今も大切に使っている。","o":["いただいた","くださった","さしあげた","もらわれた"],"a":1,"vi":"Cuốn từ điển được thầy tặng, đến giờ tôi vẫn dùng cẩn thận.","ex":"先生**に** + nhận → **いただく** (khiêm nhường của もらう) ✓.\n• くださった cần 先生**が**. • さしあげた: mình tặng người trên."},
+{"n":6,"q":"天気予報（　　）、あしたは雪が降るそうだ。","o":["について","によると","にとって","に対して"],"a":2,"vi":"Theo dự báo thời tiết, ngày mai trời có tuyết.","ex":"**N によると～そうだ**: theo N thì nghe nói ~ (nguồn tin) ✓."},
+{"n":7,"q":"暑かったので、窓を（　　）寝てしまった。","o":["開けながら","開けてから","開けたまま","開けたら"],"a":3,"vi":"Trời nóng nên tôi để nguyên cửa sổ mở mà ngủ.","ex":"**V た + まま**: để nguyên trạng thái ~ ✓."},
+{"n":8,"q":"（会社で、後輩に聞かれて）\n後輩「部長はどちらですか。」\n私「部長なら、今会議室に（　　）よ。」","o":["おります","まいります","いらっしゃいます","うかがいます"],"a":3,"vi":"(Ở công ty, được đàn em hỏi) Đàn em: Trưởng phòng ở đâu ạ?\nTôi: Trưởng phòng thì đang ở phòng họp đấy.","ex":"Nói về trưởng phòng với người **trong công ty** → tôn kính: **いらっしゃいます** ✓.\n(Nếu nói với khách bên ngoài mới dùng おります.)"},
+{"n":9,"q":"日曜日なのに、母に部屋の掃除を（　　）。","o":["させた","させられた","してくれた","してあげた"],"a":2,"vi":"Chủ nhật vậy mà tôi bị mẹ bắt dọn phòng.","ex":"**Sai khiến bị động**: させられる = bị bắt làm (không muốn). 「なのに」 thể hiện bất mãn ✓."},
+{"n":10,"q":"このペンは軽くて書き（　　）。","o":["やすい","にくい","すぎる","だす"],"a":1,"vi":"Cây bút này nhẹ, dễ viết.","ex":"**V ます + やすい**: dễ ~. Nhẹ → dễ viết ✓."},
+{"n":11,"q":"日本語が上手に話せる（　　）、毎日練習している。","o":["ために","ことに","ように","ばかりに"],"a":3,"vi":"Để có thể nói tiếng Nhật giỏi, ngày nào tôi cũng luyện tập.","ex":"Động từ **khả năng** (話せる) + mục đích → **ように** ✓. ために đi với động từ ý chí (話すために)."},
+{"n":12,"q":"A「この資料、あしたまでに（　　）。」\nB「はい、大丈夫です。」","o":["作っておいてあげますか","作っておいてもらえますか","作られますか","作らせますか"],"a":2,"vi":"A: Tài liệu này, làm sẵn giúp tôi trước ngày mai được không?\nB: Vâng, được ạ.","ex":"Nhờ người khác → **～てもらえますか** ✓."},
+{"n":13,"q":"試験に合格できたのは、毎日あきらめずに勉強した（　　）だ。","o":["からには","ことには","ものの","からこそ"],"a":4,"vi":"Đỗ được kỳ thi chính là nhờ ngày nào cũng học không bỏ cuộc.","ex":"**～からこそ**: chính vì ~ (nhấn mạnh lý do) ✓.\n• からには: một khi đã ~ • ものの: tuy ~ nhưng"}
+]},
+{"id":"2","ja":"問題2","instr":"次の文の ★ に入る最もよいものを、１・２・３・４から一つ選びなさい。","instrVi":"Sắp xếp các từ để tạo câu đúng và chọn từ ở vị trí ★.","items":[
+{"n":14,"q":"この町は ＿＿ ＿＿ ★ ＿＿ いっぱいになる。","o":["観光客で","なると","夏","に"],"a":2,"vi":"Thị trấn này cứ đến mùa hè là đầy khách du lịch.","ex":"Câu đúng: **夏** / **に** / **なると** / **観光客で** いっぱいになる.\nThứ tự: 3 → 4 → **2★** → 1\nN になると = cứ đến N là."},
+{"n":15,"q":"私が日本語を勉強し始めた ＿＿ ＿＿ ★ ＿＿ です。","o":["好きだった","のは","から","アニメが"],"a":1,"vi":"Tôi bắt đầu học tiếng Nhật là vì thích anime.","ex":"Câu đúng: **のは** / **アニメが** / **好きだった** / **から** です.\nThứ tự: 2 → 4 → **1★** → 3\n～のは～からです = (việc) ~ là vì ~."},
+{"n":16,"q":"このレストランは ＿＿ ＿＿ ★ ＿＿ 人気がある。","o":["しないと","ほど","入れない","予約"],"a":3,"vi":"Nhà hàng này nổi tiếng đến mức không đặt trước thì không vào được.","ex":"Câu đúng: **予約** / **しないと** / **入れない** / **ほど** 人気がある.\nThứ tự: 4 → 1 → **3★** → 2\n～ほど = đến mức ~."},
+{"n":17,"q":"とても疲れていたので、＿＿ ＿＿ ★ ＿＿。","o":["寝てしまった","まま","テレビを","つけた"],"a":2,"vi":"Mệt quá nên tôi để nguyên TV bật mà ngủ mất.","ex":"Câu đúng: **テレビを** / **つけた** / **まま** / **寝てしまった**.\nThứ tự: 3 → 4 → **2★** → 1"},
+{"n":18,"q":"先生が ＿＿ ＿＿ ★ ＿＿ メモしておいた。","o":["言った","ように","ことを","忘れない"],"a":4,"vi":"Tôi đã ghi chú lại để không quên những gì thầy nói.","ex":"Câu đúng: **言った** / **ことを** / **忘れない** / **ように** メモしておいた.\nThứ tự: 1 → 3 → **4★** → 2"}
+]},
+{"id":"3","ja":"問題3","instr":"つぎの文章を読んで、文章全体の内容を考えて、19 から 22 の中に入る最もよいものを、１・２・３・４から一つえらびなさい。","instrVi":"Đọc đoạn văn và chọn từ thích hợp cho các chỗ trống 19–22.","groups":[{
+"title":"自転車で通う毎日　　グエン ミン",
+"passage":"以下は、留学生の作文である。\n\n　私は毎日、自転車で大学に通っています。日本に来たばかりのころは、電車で通っていました。［19］、朝の電車はとても込んでいて、大学に着くころにはもう疲れてしまっていました。\n　そのことをゼミの先輩に話すと、自転車で通うことをすすめられました。そして、先輩がもう使わなくなった自転車を私に［20］。\n　自転車で通うようになってから、毎日の生活が変わりました。朝の空気は気持ちがいいし、運動にもなります。それに、町の小さなパン屋や川沿いの公園など、電車の窓からは見えなかったものが［21］。週末には、自転車で新しい店を探しに行くのが楽しみになりました。\n　雨の日は少し大変ですが、これからも［22］。",
+"passageVi":"Dưới đây là bài văn của một du học sinh.\n\nNHỮNG NGÀY ĐẠP XE ĐẾN TRƯỜNG — Nguyễn Minh\nNgày nào tôi cũng đạp xe đến trường. Hồi mới sang Nhật tôi đi tàu. [19: Nhưng] tàu buổi sáng rất đông, đến trường là tôi đã mệt rồi.\nKể chuyện đó với đàn anh ở seminar, anh khuyên tôi đi xe đạp. Rồi anh [20: cho] tôi chiếc xe đạp anh không dùng nữa.\nTừ khi đi xe đạp, cuộc sống hằng ngày thay đổi. Không khí buổi sáng dễ chịu, lại được vận động. Hơn nữa, những thứ không thấy được qua cửa sổ tàu như tiệm bánh mì nhỏ, công viên ven sông [21: đã trở nên thấy được]. Cuối tuần, đạp xe đi tìm cửa hàng mới thành niềm vui của tôi.\nNgày mưa hơi vất vả, nhưng từ giờ tôi [22: vẫn định đi xe đạp].",
+"items":[
+{"n":19,"q":"［19］","o":["しかし","だから","例えば","それに"],"a":1,"vi":"Nhưng tàu buổi sáng rất đông.","ex":"Câu trước: đi tàu (trung tính) → câu sau: vấn đề (đông, mệt) → **しかし** (chuyển ý đối lập) ✓."},
+{"n":20,"q":"［20］","o":["あげました","もらいました","くれました","やりました"],"a":3,"vi":"Anh ấy cho tôi chiếc xe đạp.","ex":"先輩**が**…私**に** → người khác cho mình → **くれました** ✓.\nもらいました cần chủ ngữ là 私 (私は先輩に)."},
+{"n":21,"q":"［21］","o":["見ようとしました","見えるようになりました","見せるようになりました","見られてしまいました"],"a":2,"vi":"Những thứ trước không thấy đã trở nên nhìn thấy được.","ex":"Thay đổi khả năng: trước không thấy → nay thấy → **見えるようになりました** ✓."},
+{"n":22,"q":"［22］","o":["自転車で通ったそうです","自転車で通うはずでした","自転車で通わせたいです","自転車で通うつもりです"],"a":4,"vi":"Từ giờ tôi vẫn định đi xe đạp.","ex":"これからも + dự định của bản thân → **つもりです** ✓."}
+]}]}
+]}

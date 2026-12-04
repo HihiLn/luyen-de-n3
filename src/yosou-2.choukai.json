@@ -1,0 +1,429 @@
+{
+"key": "choukai",
+"ja": "聴解",
+"mondai": [
+{
+"id": "1",
+"ja": "問題1",
+"instr": "まず質問を聞いてください。それから話を聞いて、1から4の中から、最もよいものを一つえらんでください。",
+"instrVi": "Nghe câu hỏi trước, sau đó nghe hội thoại và chọn đáp án đúng (Hiểu nhiệm vụ). Audio đề dự đoán được tạo bằng giọng đọc máy.",
+"items": [
+{
+"n": 1,
+"q": "女の人はこのあとまず何をしますか。",
+"o": [
+"病院に電話する",
+"保険証を探す",
+"薬局に行く",
+"会社に連絡する"
+],
+"a": 2,
+"script": "家で女の人と男の人が話しています。女の人はこのあとまず何をしますか。\n男：熱、まだ下がらないの？病院に行ったほうがいいよ。\n女：うん、そうする。今から電話して予約するね。\n男：あそこの病院は予約いらないよ。それより、保険証はある？\n女：あ、どこに置いたかな。財布に入ってなかった気がする。\n男：じゃあ、まずそれを見つけないと。会社には僕から連絡しておこうか？\n女：ううん、会社にはさっき連絡したから大丈夫。",
+"scriptVi": "Ở nhà, người phụ nữ và người đàn ông nói chuyện. Cô ấy trước tiên sẽ làm gì?\nNam: Sốt vẫn chưa hạ à? Đi bệnh viện đi.\nNữ: Ừ, em sẽ đi. Giờ em gọi đặt lịch.\nNam: Bệnh viện đó không cần đặt. Quan trọng hơn, có thẻ bảo hiểm không?\nNữ: À, để đâu rồi nhỉ. Hình như không có trong ví.\nNam: Vậy phải tìm cái đó trước đã. Anh báo công ty giúp nhé?\nNữ: Không, em báo công ty lúc nãy rồi nên không sao.",
+"ex": "Không cần đặt lịch; công ty báo rồi → trước tiên **tìm thẻ bảo hiểm** → **2**."
+},
+{
+"n": 2,
+"q": "男の学生は何を準備しなければなりませんか。",
+"o": [
+"写真と申込書",
+"写真とパスポート",
+"申込書と学生証",
+"パスポートと学生証"
+],
+"a": 4,
+"script": "大学の事務室で男の学生と係の人が話しています。男の学生は何を準備しなければなりませんか。\n男：すみません、来月の留学プログラムに申し込みたいんですが。\n女：はい。申込書はこちらで今書いていただけます。それから、写真が1枚必要です。\n男：写真は、去年撮ったのがあるので、今持っています。\n女：あ、それなら大丈夫ですね。あとは、パスポートと学生証のコピーをお願いします。\n男：今日は持ってきていないので、あした持ってきます。",
+"scriptVi": "Ở phòng hành chính trường, nam sinh và nhân viên nói chuyện. Nam sinh phải chuẩn bị gì?\nNam: Xin lỗi, em muốn đăng ký chương trình du học tháng sau.\nNữ: Vâng. Đơn đăng ký em có thể viết ở đây ngay bây giờ. Ngoài ra cần 1 tấm ảnh.\nNam: Ảnh thì em có ảnh chụp năm ngoái, đang mang theo.\nNữ: À, vậy thì được. Còn lại xin em bản sao hộ chiếu và thẻ sinh viên.\nNam: Hôm nay em không mang, mai em mang đến.",
+"ex": "Đơn viết tại chỗ; ảnh có sẵn → cần chuẩn bị **bản sao hộ chiếu + thẻ SV** → **4**."
+},
+{
+"n": 3,
+"q": "男の人はどの部屋を予約しますか。",
+"o": [
+"和室で、朝ご飯つき",
+"和室で、朝ご飯なし",
+"洋室で、朝ご飯つき",
+"洋室で、朝ご飯なし"
+],
+"a": 3,
+"script": "男の人がホテルに電話しています。男の人はどの部屋を予約しますか。\n女：お電話ありがとうございます。みどりホテルでございます。\n男：あの、来週の土曜日に二人で泊まりたいんですが。\n女：はい。和室と洋室がございますが、どちらがよろしいですか。\n男：和室がいいんですが。\n女：申し訳ございません。その日は和室がもういっぱいでして、洋室でしたらご用意できます。\n男：じゃあ、洋室で。朝ご飯はつけられますか。\n女：はい、お一人様1,000円でございます。\n男：じゃあ、お願いします。",
+"scriptVi": "Người đàn ông gọi điện cho khách sạn. Anh ấy đặt phòng nào?\nNữ: Cảm ơn quý khách đã gọi. Khách sạn Midori xin nghe.\nNam: À, thứ Bảy tuần sau tôi muốn ở hai người.\nNữ: Vâng. Có phòng kiểu Nhật và phòng kiểu Tây, quý khách chọn loại nào ạ?\nNam: Tôi muốn phòng kiểu Nhật.\nNữ: Thành thật xin lỗi, hôm đó phòng Nhật đã kín, phòng Tây thì có thể chuẩn bị.\nNam: Vậy phòng Tây. Có thể thêm bữa sáng không?\nNữ: Vâng, 1.000 yên/người.\nNam: Vậy cho tôi luôn.",
+"ex": "Phòng Nhật hết → **phòng Tây** + **có bữa sáng** → **3**."
+},
+{
+"n": 4,
+"q": "女の人は何曜日にゴミを出しますか。",
+"o": [
+"月曜日",
+"火曜日",
+"水曜日",
+"木曜日"
+],
+"a": 4,
+"script": "アパートで女の人と管理人が話しています。女の人は何曜日にゴミを出しますか。\n女：すみません、古い雑誌を捨てたいんですが、何曜日に出せばいいですか。\n男：雑誌や新聞は、資源ゴミですから、水曜日です。\n女：水曜日ですね。\n男：あ、でも、今週の水曜日は祝日なので、次の日に変わります。\n女：わかりました。じゃあ、そうします。",
+"scriptVi": "Ở chung cư, người phụ nữ và người quản lý nói chuyện. Cô ấy đổ rác thứ mấy?\nNữ: Xin lỗi, tôi muốn vứt tạp chí cũ, đổ thứ mấy thì được ạ?\nNam: Tạp chí, báo là rác tái chế nên là thứ Tư.\nNữ: Thứ Tư nhỉ.\nNam: À, nhưng thứ Tư tuần này là ngày lễ nên đổi sang ngày hôm sau.\nNữ: Tôi hiểu rồi. Vậy tôi sẽ làm vậy.",
+"ex": "Thứ Tư lễ → **ngày hôm sau = thứ Năm** → **4**."
+},
+{
+"n": 5,
+"q": "男の人はこのあと何をしますか。",
+"o": [
+"お客さんに電話する",
+"見積書を直す",
+"課長に見積書を見せる",
+"見積書をお客さんに送る"
+],
+"a": 2,
+"script": "会社で女の人と男の人が話しています。男の人はこのあと何をしますか。\n男：課長、見積書ができたので、お客さんにメールで送ってもいいですか。\n女：ちょっと見せて。…あ、ここ、金額が先月のままになってるよ。\n男：あ、本当だ。すみません。\n女：直したら、もう一度私に見せてね。それから送って。\n男：わかりました。",
+"scriptVi": "Ở công ty, người phụ nữ và người đàn ông nói chuyện. Anh ấy sau đó làm gì?\nNam: Trưởng phòng, bảng báo giá xong rồi, tôi gửi email cho khách được chưa ạ?\nNữ: Cho xem chút. …À, chỗ này số tiền vẫn để như tháng trước.\nNam: A, đúng thật. Xin lỗi.\nNữ: Sửa xong thì cho tôi xem lại lần nữa. Rồi mới gửi.\nNam: Vâng.",
+"ex": "Thứ tự: **sửa** → cho trưởng phòng xem → gửi. Việc tiếp theo: **2**."
+},
+{
+"n": 6,
+"q": "学生たちは、あした何時にどこに集まりますか。",
+"o": [
+"8時に学校",
+"8時に駅",
+"8時半に学校",
+"8時半に駅"
+],
+"a": 2,
+"script": "先生が学生たちに話しています。学生たちは、あした何時にどこに集まりますか。\nあしたは工場見学に行きます。最初は、学校に8時半に集まって、みんなでバスで行く予定でした。でも、バスの会社の都合で、電車で行くことになりました。ですから、学校ではなく、駅に集まってください。時間は、電車の時間に合わせて、予定より30分早くなります。遅れないようにしてくださいね。",
+"scriptVi": "Giáo viên nói với học sinh. Ngày mai tập trung lúc mấy giờ, ở đâu?\nMai chúng ta đi tham quan nhà máy. Ban đầu định tập trung ở trường lúc 8:30, cả lớp đi xe buýt. Nhưng do công ty xe buýt có việc nên sẽ đi tàu. Vì thế đừng đến trường mà hãy tập trung ở ga. Giờ giấc theo giờ tàu, sớm hơn dự định 30 phút. Đừng đến muộn nhé.",
+"ex": "Địa điểm: **ga**. Giờ: 8:30 − 30 phút = **8:00** → **2**."
+}
+]
+},
+{
+"id": "2",
+"ja": "問題2",
+"instr": "まず質問を聞いてください。そのあと、問題用紙を見てください。読む時間があります。それから話を聞いて、1から4の中から、最もよいものを一つえらんでください。",
+"instrVi": "Nghe câu hỏi, đọc lựa chọn, rồi nghe và chọn đáp án (Hiểu điểm chính).",
+"items": [
+{
+"n": 1,
+"q": "女の人はどうして遅れましたか。",
+"o": [
+"寝坊したから",
+"電車が止まったから",
+"道が込んでいたから",
+"忘れ物を取りに帰ったから"
+],
+"a": 4,
+"script": "男の人と女の人が話しています。女の人はどうして遅れましたか。\n男：遅かったね。寝坊したの？\n女：ううん、ちゃんと起きたよ。電車も時間どおりだったし。\n男：じゃあ、どうしたの？\n女：駅に着いてから、きょう渡す資料を家に置いてきたことに気づいて、取りに戻ったの。ごめんね。",
+"scriptVi": "Người đàn ông và người phụ nữ nói chuyện. Vì sao cô ấy đến muộn?\nNam: Muộn thế. Ngủ quên à?\nNữ: Không, tớ dậy đúng giờ. Tàu cũng đúng giờ.\nNam: Vậy sao thế?\nNữ: Đến ga mới nhận ra để quên tài liệu đưa hôm nay ở nhà, nên quay về lấy. Xin lỗi nhé.",
+"ex": "Quay về lấy tài liệu quên → **4**. 1, 2 phủ nhận."
+},
+{
+"n": 2,
+"q": "男の人は、新しい靴のどこが一番いいと言っていますか。",
+"o": [
+"色",
+"軽さ",
+"値段",
+"デザイン"
+],
+"a": 2,
+"script": "女の人と男の人が話しています。男の人は、新しい靴のどこが一番いいと言っていますか。\n女：その靴、新しいの？いい色だね。\n男：ありがとう。色はちょっと地味かなと思ったんだけど。\n女：デザインもかっこいいよ。高かったでしょう？\n男：セールで安かったんだ。でも、何よりいいのは、すごく軽いことなんだよ。一日中歩いても全然疲れないんだ。",
+"scriptVi": "Người phụ nữ và người đàn ông nói chuyện. Anh ấy nói điểm tốt nhất của giày mới là gì?\nNữ: Đôi giày đó mới à? Màu đẹp nhỉ.\nNam: Cảm ơn. Màu thì tớ nghĩ hơi giản dị.\nNữ: Kiểu dáng cũng ngầu. Đắt lắm hả?\nNam: Giảm giá nên rẻ. Nhưng tốt nhất là rất nhẹ. Đi cả ngày cũng không mệt chút nào.",
+"ex": "「何よりいいのは、すごく軽いこと」→ **2**."
+},
+{
+"n": 3,
+"q": "女の人は、どうしてテニス部をやめましたか。",
+"o": [
+"練習が厳しかったから",
+"アルバイトが忙しくなったから",
+"けがをしたから",
+"ほかの部に入りたかったから"
+],
+"a": 3,
+"script": "大学で男の学生と女の学生が話しています。女の人は、どうしてテニス部をやめましたか。\n男：テニス部、やめたんだって？練習、厳しかったの？\n女：練習は厳しかったけど、楽しかったよ。\n男：じゃあ、アルバイトが忙しくなったとか？\n女：ううん。実は、夏に試合で手首を痛めちゃって、お医者さんに、しばらくテニスはやめるように言われたの。治ったら、またやりたいんだけどね。",
+"scriptVi": "Ở trường, nam sinh và nữ sinh nói chuyện. Vì sao nữ sinh bỏ câu lạc bộ tennis?\nNam: Nghe nói cậu bỏ CLB tennis? Tập luyện khắc nghiệt à?\nNữ: Tập khắc nghiệt nhưng vui.\nNam: Vậy là làm thêm bận lên à?\nNữ: Không. Thật ra mùa hè tớ đau cổ tay trong trận đấu, bác sĩ bảo tạm thời nghỉ tennis. Khỏi rồi tớ muốn chơi lại.",
+"ex": "手首を痛めた = **bị thương** → **3**."
+},
+{
+"n": 4,
+"q": "男の人は、この町の何が一番気に入っていますか。",
+"o": [
+"自然が多いこと",
+"人が親切なこと",
+"食べ物がおいしいこと",
+"交通が便利なこと"
+],
+"a": 2,
+"script": "女の人と男の人が、男の人が引っ越した町について話しています。男の人は、この町の何が一番気に入っていますか。\n女：新しい町はどう？\n男：山も川も近くて、景色がいいんだ。魚もおいしいし。\n女：いいね。でも、交通は不便でしょう？\n男：まあ、バスが1時間に1本だからね。でも、それより、近所の人たちがみんな親切なのが一番うれしいんだ。野菜を分けてくれたり、困ったときに助けてくれたり。",
+"scriptVi": "Người phụ nữ và người đàn ông nói về thị trấn anh ấy chuyển đến. Anh ấy thích điều gì nhất?\nNữ: Thị trấn mới thế nào?\nNam: Gần núi gần sông, cảnh đẹp. Cá cũng ngon.\nNữ: Hay nhỉ. Nhưng giao thông bất tiện đúng không?\nNam: Ừ, xe buýt 1 tiếng 1 chuyến. Nhưng hơn cả, điều vui nhất là hàng xóm ai cũng tốt. Chia rau cho, giúp khi gặp khó khăn.",
+"ex": "「それより…親切なのが一番うれしい」→ **2**."
+},
+{
+"n": 5,
+"q": "女の人は、どうして料理の写真をSNSに載せるのをやめましたか。",
+"o": [
+"写真を撮るのが下手だから",
+"料理が冷めてしまうから",
+"見る人が少なかったから",
+"時間がもったいないから"
+],
+"a": 2,
+"script": "男の人と女の人が話しています。女の人は、どうして料理の写真をSNSに載せるのをやめましたか。\n男：最近、料理の写真、載せてないね。\n女：うん、やめたの。\n男：たくさんの人が見てたのに、もったいない。\n女：そうなんだけど、きれいに撮ろうとすると、何枚も撮り直すでしょう。その間に、せっかくの料理が冷めちゃうの。おいしいうちに食べたいからね。",
+"scriptVi": "Người đàn ông và người phụ nữ nói chuyện. Vì sao cô ấy thôi đăng ảnh món ăn lên mạng xã hội?\nNam: Dạo này cậu không đăng ảnh món ăn nhỉ.\nNữ: Ừ, tớ thôi rồi.\nNam: Nhiều người xem vậy mà, tiếc thế.\nNữ: Đúng vậy, nhưng muốn chụp đẹp thì phải chụp lại nhiều lần đúng không. Trong lúc đó món ăn nguội mất. Tớ muốn ăn khi còn ngon.",
+"ex": "「その間に…料理が冷めちゃう」→ **2**. 3 ✗: nhiều người xem."
+},
+{
+"n": 6,
+"q": "話している人は、この博物館の何が一番特徴的だと言っていますか。",
+"o": [
+"建物が古いこと",
+"展示物にさわれること",
+"入場料が無料なこと",
+"夜遅くまで開いていること"
+],
+"a": 2,
+"script": "テレビで女の人が博物館について話しています。女の人は、この博物館の何が一番特徴的だと言っていますか。\n今日は、先月新しくできた科学博物館に来ています。建物は、100年前の小学校を利用しているそうです。入場料は大人500円です。そして、何といってもこの博物館の一番の特徴は、ほとんどの展示物に、実際に手でさわってみることができることです。子どもたちが夢中になって遊びながら学んでいますね。",
+"scriptVi": "Người phụ nữ nói về bảo tàng trên TV. Cô ấy nói đặc trưng nhất của bảo tàng là gì?\nHôm nay chúng tôi đến bảo tàng khoa học mới mở tháng trước. Toà nhà nghe nói tận dụng trường tiểu học 100 năm trước. Vé vào người lớn 500 yên. Và dù sao đi nữa, đặc trưng lớn nhất của bảo tàng là hầu hết hiện vật đều có thể chạm tay vào thực tế. Bọn trẻ vừa chơi say mê vừa học.",
+"ex": "「何といっても…一番の特徴は…さわってみることができる」→ **2**.\n3 ✗ có 500 yên."
+}
+]
+},
+{
+"id": "3",
+"ja": "問題3",
+"instr": "問題用紙に何もいんさつされていません。全体としてどんな内容かを聞く問題です。話の前に質問はありません。",
+"instrVi": "Nghe toàn bộ nội dung (Hiểu khái quát), rồi nghe câu hỏi và lựa chọn.",
+"items": [
+{
+"n": 1,
+"ask": "男の人は何について話していますか。",
+"o": [
+"よく眠るための方法",
+"寝る前にスマホを見る人が多い理由",
+"朝早く起きることの良い点",
+"夜遅くまで働く人の問題"
+],
+"a": 1,
+"script": "ラジオで男の人が話しています。\n最近、よく眠れないという人が増えています。眠る1時間前にはスマートフォンやパソコンを見るのをやめましょう。また、ぬるいお風呂にゆっくり入ると、体が温まって眠りやすくなります。それから、毎朝同じ時間に起きることも大切です。今夜から、ぜひ試してみてください。",
+"scriptVi": "Người đàn ông nói trên radio.\nGần đây số người nói ngủ không ngon tăng lên. Trước khi ngủ 1 tiếng hãy ngừng xem điện thoại, máy tính. Ngoài ra, ngâm bồn nước ấm thong thả thì cơ thể ấm lên, dễ ngủ. Rồi, dậy cùng giờ mỗi sáng cũng quan trọng. Từ tối nay, nhất định hãy thử nhé.\nCâu hỏi: Người đàn ông nói về điều gì?\n1. Cách để ngủ ngon 2. Lý do nhiều người xem điện thoại trước khi ngủ 3. Lợi ích của dậy sớm 4. Vấn đề người làm việc khuya",
+"ex": "Liệt kê các cách: ngừng điện thoại, tắm nước ấm, dậy cùng giờ → **cách ngủ ngon** → **1**."
+},
+{
+"n": 2,
+"ask": "女の人は、映画についてどう思っていますか。",
+"o": [
+"話も俳優もよかった",
+"話はよかったが、長すぎた",
+"俳優はよかったが、話がつまらなかった",
+"話も俳優もよくなかった"
+],
+"a": 3,
+"script": "男の人と女の人が映画を見たあとで話しています。\n男：どうだった？\n女：主人公の俳優さん、すごく演技が上手だったね。表情だけで気持ちが伝わってきた。\n男：うん、そうだね。\n女：でも、話のほうは…最初から最後まで、次に何が起こるか全部わかっちゃって。正直、途中で眠くなったよ。",
+"scriptVi": "Người đàn ông và người phụ nữ nói chuyện sau khi xem phim.\nNam: Thế nào?\nNữ: Diễn viên chính diễn rất giỏi nhỉ. Chỉ nét mặt thôi cũng truyền được cảm xúc.\nNam: Ừ, đúng.\nNữ: Nhưng còn cốt truyện thì… từ đầu đến cuối đoán được hết chuyện gì xảy ra tiếp. Nói thật giữa chừng tớ buồn ngủ.\nCâu hỏi: Người phụ nữ nghĩ gì về bộ phim?\n1. Truyện và diễn viên đều hay 2. Truyện hay nhưng dài quá 3. Diễn viên giỏi nhưng truyện chán 4. Cả hai đều không hay",
+"ex": "Khen diễn viên, chê cốt truyện (đoán được hết, buồn ngủ) → **3**."
+},
+{
+"n": 3,
+"ask": "女の人は何について説明していますか。",
+"o": [
+"図書館の新しいサービス",
+"図書館が閉館する理由",
+"本の正しい読み方",
+"図書館の利用時間の変更"
+],
+"a": 1,
+"script": "図書館で係の人が話しています。\n皆さん、来月から、この図書館では、インターネットで本の予約ができるようになります。予約した本が用意できたら、メールでお知らせします。また、駅前の市民センターでも本を受け取ったり返したりできるようになります。仕事や学校で忙しい方も、ぜひご利用ください。",
+"scriptVi": "Nhân viên thư viện nói.\nThưa các bạn, từ tháng sau thư viện này có thể đặt sách qua internet. Khi sách đặt đã sẵn sàng sẽ báo qua email. Ngoài ra, có thể nhận và trả sách cả ở trung tâm thị dân trước ga. Những ai bận việc hay học cũng hãy sử dụng nhé.\nCâu hỏi: Người phụ nữ giải thích về điều gì?\n1. Dịch vụ mới của thư viện 2. Lý do thư viện đóng cửa 3. Cách đọc sách đúng 4. Thay đổi giờ mở cửa",
+"ex": "Đặt sách online, nhận/trả ở trung tâm → **dịch vụ mới** → **1**."
+}
+]
+},
+{
+"id": "4",
+"ja": "問題4",
+"instr": "やじるし(➞)の人は何と言いますか。1から3の中から、最もよいものを一つえらんでください。（この予想問題では、場面を文で示しています）",
+"instrVi": "Người được chỉ sẽ nói gì? (Đề dự đoán không có tranh nên tình huống được ghi bằng chữ.)",
+"items": [
+{
+"n": 1,
+"q": "友達の家で、トイレを借りたいです。何と言いますか。",
+"who": "女",
+"o": [
+"トイレ、貸してあげようか。",
+"ちょっとトイレ借りてもいい？",
+"トイレ、使ってくれる？"
+],
+"a": 2,
+"scriptVi": "Ở nhà bạn, bạn muốn mượn nhà vệ sinh. Bạn nói gì?\n1. Tớ cho cậu mượn nhà vệ sinh nhé? 2. Cho tớ mượn nhà vệ sinh chút được không? 3. Dùng nhà vệ sinh giúp tớ nhé?",
+"ex": "Xin phép → **～てもいい？** → **2**.",
+"script": "友達の家で、トイレを借りたいです。何と言いますか。\n1、トイレ、貸してあげようか。\n2、ちょっとトイレ借りてもいい？\n3、トイレ、使ってくれる？"
+},
+{
+"n": 2,
+"q": "会社で、先に帰ります。まだ仕事をしている人に何と言いますか。",
+"who": "男",
+"o": [
+"お先に失礼します。",
+"お疲れさまでした。お先にどうぞ。",
+"ただいま帰りました。"
+],
+"a": 1,
+"scriptVi": "Ở công ty, bạn về trước. Bạn nói gì với người vẫn đang làm?\n1. Tôi xin phép về trước. 2. Anh/chị vất vả rồi. Xin mời về trước. 3. Tôi đã về rồi đây.",
+"ex": "Về trước người khác → **お先に失礼します** → **1**.",
+"script": "会社で、先に帰ります。まだ仕事をしている人に何と言いますか。\n1、お先に失礼します。\n2、お疲れさまでした。お先にどうぞ。\n3、ただいま帰りました。"
+},
+{
+"n": 3,
+"q": "レストランで、注文した料理がまだ来ません。店員に何と言いますか。",
+"who": "女",
+"o": [
+"すみません、注文した料理、まだでしょうか。",
+"すみません、料理を注文してもらえますか。",
+"すみません、料理はもう来ましたか。"
+],
+"a": 1,
+"scriptVi": "Ở nhà hàng, món đã gọi vẫn chưa ra. Bạn nói gì với nhân viên?\n1. Xin lỗi, món tôi gọi vẫn chưa có ạ? 2. Xin lỗi, gọi món giúp tôi được không? 3. Xin lỗi, món đã đến chưa?",
+"ex": "Hỏi món chưa ra → **1**.",
+"script": "レストランで、注文した料理がまだ来ません。店員に何と言いますか。\n1、すみません、注文した料理、まだでしょうか。\n2、すみません、料理を注文してもらえますか。\n3、すみません、料理はもう来ましたか。"
+},
+{
+"n": 4,
+"q": "先生に、作文を見てもらいたいです。何と言いますか。",
+"who": "男",
+"o": [
+"先生、作文を見てあげましょうか。",
+"先生、作文を見ていただけませんか。",
+"先生、作文を見せてくださいませんか。"
+],
+"a": 2,
+"scriptVi": "Bạn muốn nhờ thầy xem bài văn. Bạn nói gì?\n1. Thầy ơi, em xem bài văn cho thầy nhé? 2. Thầy ơi, thầy xem giúp em bài văn được không ạ? 3. Thầy ơi, thầy cho em xem bài văn được không ạ?",
+"ex": "Nhờ người trên → **～ていただけませんか** → **2**. 3: xin xem bài của thầy (ngược).",
+"script": "先生に、作文を見てもらいたいです。何と言いますか。\n1、先生、作文を見てあげましょうか。\n2、先生、作文を見ていただけませんか。\n3、先生、作文を見せてくださいませんか。"
+}
+]
+},
+{
+"id": "5",
+"ja": "問題5",
+"instr": "問題用紙に何もいんさつされていません。まず文を聞いてください。それから、そのへんじを聞いて、1から3の中から、最もよいものを一つえらんでください。",
+"instrVi": "Nghe câu nói rồi chọn câu đáp phù hợp nhất.",
+"items": [
+{
+"n": 1,
+"script": "女：田中さん、この荷物、どこに置けばいいですか。",
+"who": "男",
+"o": [
+"あ、そこの机の上にお願いします。",
+"はい、置いてもいいですよ。",
+"荷物、重かったですか。"
+],
+"a": 1,
+"scriptVi": "Anh Tanaka, đồ này để đâu thì được ạ?\n1. À, nhờ để trên bàn kia. 2. Vâng, để cũng được. 3. Đồ nặng không?",
+"ex": "Hỏi để đâu → chỉ chỗ: **1**."
+},
+{
+"n": 2,
+"script": "男：昨日のパーティー、来られなくて残念だったね。",
+"who": "女",
+"o": [
+"うん、楽しかったね。",
+"うん、行きたかったんだけど。",
+"来てくれてありがとう。"
+],
+"a": 2,
+"scriptVi": "Tiệc hôm qua cậu không đến được, tiếc nhỉ.\n1. Ừ, vui nhỉ. 2. Ừ, tớ muốn đi lắm nhưng… 3. Cảm ơn đã đến.",
+"ex": "Người nghe không đến được → tiếc: **2**."
+},
+{
+"n": 3,
+"script": "女：この書類、コピーしましょうか。",
+"who": "男",
+"o": [
+"はい、コピーしました。",
+"あ、お願いします。助かります。",
+"コピーしてもいいですか。"
+],
+"a": 2,
+"scriptVi": "Tài liệu này để tôi photo nhé?\n1. Vâng, tôi photo rồi. 2. À, nhờ chị. Đỡ quá. 3. Tôi photo được không?",
+"ex": "Nhận lời đề nghị giúp: **2**."
+},
+{
+"n": 4,
+"script": "男：すみません、この席、空いていますか。",
+"who": "女",
+"o": [
+"ええ、どうぞ。",
+"はい、空いていました。",
+"いいえ、どういたしまして。"
+],
+"a": 1,
+"scriptVi": "Xin lỗi, ghế này trống không ạ?\n1. Vâng, xin mời. 2. Vâng, đã trống. 3. Không có gì.",
+"ex": "**ええ、どうぞ** → **1**."
+},
+{
+"n": 5,
+"script": "女：もう12時だ。そろそろお昼にしない？",
+"who": "男",
+"o": [
+"うん、お昼にしたよ。",
+"そうだね。何食べようか。",
+"お昼はまだ12時だよ。"
+],
+"a": 2,
+"scriptVi": "12 giờ rồi. Đi ăn trưa thôi chứ?\n1. Ừ, ăn trưa rồi. 2. Ừ. Ăn gì đây? 3. Trưa vẫn còn 12 giờ mà.",
+"ex": "Đồng ý rủ: **2**."
+},
+{
+"n": 6,
+"script": "男：部長、お忙しいところ申し訳ありませんが、少しよろしいでしょうか。",
+"who": "女",
+"o": [
+"ええ、いいですよ。何ですか。",
+"はい、少しよろしいです。",
+"いいえ、忙しくありませんでした。"
+],
+"a": 1,
+"scriptVi": "Trưởng phòng, xin lỗi lúc anh/chị đang bận, cho tôi chút thời gian được không ạ?\n1. Ừ, được. Chuyện gì? 2. Vâng, hơi được ạ. 3. Không, đã không bận.",
+"ex": "Cấp trên trả lời tự nhiên: **1**."
+},
+{
+"n": 7,
+"script": "女：あれ、髪切った？似合ってるね。",
+"who": "男",
+"o": [
+"ありがとう。ちょっと短くしすぎたかな。",
+"うん、切ってあげるよ。",
+"似合わなくてごめんね。"
+],
+"a": 1,
+"scriptVi": "Ơ, cắt tóc à? Hợp lắm.\n1. Cảm ơn. Có ngắn quá không nhỉ. 2. Ừ, tớ cắt cho. 3. Xin lỗi vì không hợp.",
+"ex": "Được khen → cảm ơn: **1**."
+},
+{
+"n": 8,
+"script": "男：この仕事、今日中に終わりそう？",
+"who": "女",
+"o": [
+"はい、終わりました。",
+"ええ、なんとか終わらせます。",
+"今日は終わりですか。"
+],
+"a": 2,
+"scriptVi": "Việc này có vẻ xong trong hôm nay không?\n1. Vâng, xong rồi. 2. Vâng, tôi sẽ cố làm xong. 3. Hôm nay hết rồi à?",
+"ex": "～そう？ (dự đoán, chưa xong) → **なんとか終わらせます** → **2**."
+},
+{
+"n": 9,
+"script": "女：週末、もしよかったら、うちに遊びに来ない？",
+"who": "男",
+"o": [
+"うん、遊びに来てね。",
+"え、いいの？ぜひ行きたい。",
+"じゃ、待ってるね。"
+],
+"a": 2,
+"scriptVi": "Cuối tuần, nếu được thì đến nhà tớ chơi không?\n1. Ừ, đến chơi nhé. 2. Ơ, được à? Nhất định tớ muốn đi. 3. Vậy tớ đợi nhé.",
+"ex": "Được mời → nhận lời: **2**. 1, 3 là câu của người mời."
+}
+]
+}
+]
+}

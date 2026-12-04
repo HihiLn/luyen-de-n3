@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện đề JLPT N3</title>
+<link rel="stylesheet" href="style.css?v=10">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">N3 <span>練習</span></a>
+  <nav>
+    <a href="#/" data-nav="home">Đề thi</a>
+    <a href="#/tutu" data-nav="tutu">Trúng tủ</a>
+    <a href="#/review" data-nav="review">Ôn câu sai <b id="wrongBadge" class="badge">0</b></a>
+    <a href="#/stats" data-nav="stats">Thống kê</a>
+  </nav>
+  <div class="toggles">
+    <label class="tg" title="Hiện / ẩn furigana (cách đọc hiragana trên chữ Hán)"><input type="checkbox" id="tgFuri" checked><span>ふりがな</span></label>
+    <label class="tg" title="Hiện bản dịch tiếng Việt ngay cả trước khi trả lời"><input type="checkbox" id="tgVi"><span>Dịch luôn</span></label>
+  </div>
+</header>
+<main id="app"></main>
+<div id="audioBar" class="audiobar hidden">
+  <div class="ab-title" id="abTitle"></div>
+  <audio id="audio" controls preload="none"></audio>
+  <div class="ab-ctrl">
+    <button data-skip="-5">−5s</button><button data-skip="5">+5s</button>
+    <select id="abRate"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option></select>
+  </div>
+</div>
+<script src="data/index.js"></script>
+<script src="data/lists.js?v=3"></script>
+<script src="app.js?v=14"></script>
+</body>
+</html>
