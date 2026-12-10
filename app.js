@@ -288,15 +288,37 @@ function viewTutu(){
   h+='<h2 class="h2">Bảng tra – học thuộc</h2><div class="grid">'+Object.entries(L).map(([id,l])=>`<a class="ecard" href="#/list/${id}" style="text-decoration:none;color:inherit"><h3>${esc(l.title)}</h3><div class="meta">${l.items.length} mục</div><div class="note" style="margin:0">${esc(l.desc)}</div><div class="btnrow"><span class="btn sm pri">Mở bảng →</span></div></a>`).join('')+'</div>';
   app.innerHTML=h;
 }
-const LCOL={w:'Từ',hv:'Hán Việt',r:'Cách đọc',s:'Đồng nghĩa',m:'Nghĩa'};
-let LST={q:'',hide:{},x:0,sort:'n'};
-function viewList(id){
-  setNav('tutu'); setAudio(null);
-  const l=(window.N3_LISTS||{})[id]; if(!l){ app.innerHTML='<div class="empty">Không tìm thấy bảng.</div>'; return; }
+const LCOL={w:'Từ',hv:'Hán Việt',r:'Cách đọc',s:'Đồng nghĩa',m:'Nghĩa',k:'Âm On / Kun',e:'Ví dụ'};
+let LST={q:'',hide:{},x:0,sort:'n',g:''}, LSTid='';
+function loadKT(){ if(window.N3_KT) return Promise.resolve(window.N3_KT); return new Promise((res,rej)=>{ const s=document.createElement('script'); s.src='data/kienthuc.js?v='+(window.N3_KT_V||1); s.onload=()=>res(window.N3_KT); s.onerror=()=>rej(new Error('Không tải được dữ liệu Kiến thức')); document.head.appendChild(s); }); }
+async function viewKT(sub){
+  setNav('kt'); setAudio(null);
+  app.innerHTML='<p class="sub">Đang tải…</p>';
+  let K; try{ K=await loadKT(); }catch(e){ app.innerHTML=`<div class="empty">${esc(e.message)}</div>`; return; }
+  if(sub==='dokkai') return viewKTRead(K.dokkai);
+  if(sub) return viewList(sub,K);
+  const cards=[['vocab','📘','Từ vựng N3'],['kanji','🈶','Chữ Hán N3'],['grammar','🧩','Ngữ pháp N3'],['dokkai','📖','Đọc hiểu N3']];
+  let h=`<h1>Kiến thức N3</h1><p class="sub">Tổng hợp kiến thức JLPT N3 theo 4 mảng. Bảng tra có tìm kiếm, lọc theo nhóm và che cột để tự kiểm tra.</p><div class="grid">`;
+  h+=cards.map(([k,ic,t])=>{ const o=K[k]; const meta=k==='dokkai'?`${o.sections.length} chủ đề`:`${o.items.length} mục · ${new Set(o.items.map(i=>i.g)).size} nhóm`; return `<a class="ecard" href="#/kt/${k}" style="text-decoration:none;color:inherit"><h3>${ic} ${esc(t)}</h3><div class="meta">${meta}</div><p class="note" style="margin:6px 0 0">${esc(o.desc||'')}</p></a>`; }).join('');
+  app.innerHTML=h+'</div>';
+}
+function viewKTRead(d){
+  let h=`<div class="crumbs"><a href="#/kt">Kiến thức N3</a> › ${esc(d.title)}</div><h1>${esc(d.title)}</h1><p class="sub">${esc(d.desc)}</p>`;
+  h+='<div class="card ktoc">'+d.sections.map((x,i)=>`<a href="javascript:void 0" data-sec="${i}">${i+1}. ${esc(x.t)}</a>`).join('')+'</div>';
+  h+=d.sections.map((x,i)=>`<section class="card ktsec" id="kts-${i}"><h2>${i+1}. ${esc(x.t)}</h2>${x.h}</section>`).join('');
+  app.innerHTML=h;
+  app.querySelectorAll('[data-sec]').forEach(a=>a.onclick=()=>document.getElementById('kts-'+a.dataset.sec).scrollIntoView({behavior:'smooth'}));
+}
+function viewList(id,K){
+  const kt=!!K; setNav(kt?'kt':'tutu'); setAudio(null);
+  const l=kt?K[id]:(window.N3_LISTS||{})[id]; if(!l||!l.items){ app.innerHTML='<div class="empty">Không tìm thấy bảng.</div>'; return; }
+  if(LSTid!==id){ LST={q:'',hide:{},x:0,sort:'n',g:''}; LSTid=id; }
+  const gs=[...new Set(l.items.map(i=>i.g).filter(Boolean))];
   const xs=[...new Set(l.items.map(i=>i.x))].sort((a,b)=>b-a); const hasX=l.items.some(i=>i.x!=null); const lab=c=>(l.labels&&l.labels[c])||LCOL[c];
-  let h=`<div class="crumbs"><a href="#/tutu">Trúng tủ</a> › ${esc(l.title)}</div><h1>${esc(l.title)}</h1><p class="sub">${esc(l.desc)} Bấm vào ô bị che để xem đáp án.</p>
+  let h=`<div class="crumbs">${kt?'<a href="#/kt">Kiến thức N3</a>':'<a href="#/tutu">Trúng tủ</a>'} › ${esc(l.title)}</div><h1>${esc(l.title)}</h1><p class="sub">${esc(l.desc)} Bấm vào ô bị che để xem đáp án.</p>
   <div class="card lctl"><input id="lq" placeholder="Tìm (chữ Hán, cách đọc, nghĩa…)" value="${esc(LST.q)}">
   <span class="note" style="margin:0">Che:</span>${l.cols.filter(c=>c!=='w').map(c=>`<label class="tg"><input type="checkbox" data-hide="${c}" ${LST.hide[c]?'checked':''}><span>${lab(c)}</span></label>`).join('')}
+  ${gs.length?`<select id="lg"><option value="">Tất cả nhóm (${gs.length})</option>${gs.map(g=>`<option ${LST.g===g?'selected':''}>${esc(g)}</option>`).join('')}</select>`:''}
   ${hasX?`<select id="lx"><option value="0">Mọi mức XH</option>${xs.map(x=>`<option value="${x}" ${+LST.x===x?'selected':''}>XH ≥ ${x}</option>`).join('')}</select>`:''}
   <select id="ls"><option value="n">Theo STT</option>${hasX?`<option value="x" ${LST.sort==='x'?'selected':''}>XH cao trước</option>`:''}<option value="rand" ${LST.sort==='rand'?'selected':''}>Xáo trộn</option></select>
   <span id="lcount" class="note" style="margin:0"></span></div>
@@ -305,12 +327,14 @@ function viewList(id){
   let order=l.items.slice();
   const draw=()=>{
     const q=LST.q.trim().toLowerCase();
-    let it=order.filter(i=>(!+LST.x||i.x>=+LST.x)&&(!q||[i.w,i.r,i.m,i.hv,i.s,i.e].some(v=>v&&String(v).toLowerCase().includes(q))));
+    let it=order.filter(i=>(!LST.g||i.g===LST.g)&&(!+LST.x||i.x>=+LST.x)&&(!q||[i.w,i.r,i.m,i.hv,i.s,i.e,i.k].some(v=>v&&String(v).toLowerCase().includes(q))));
     $('#lcount').textContent=it.length+' mục';
-    $('#lbody').innerHTML=it.map(i=>`<tr><td class="note">${i.n}</td>${l.cols.map(c=>`<td class="c-${c}${LST.hide[c]?' hid':''}">${esc(i[c]||'')}</td>`).join('')}${hasX?`<td><b class="xh x${Math.min(i.x,5)}">${i.x}</b></td>`:''}</tr>`).join('');
+    let pg=null; const showG=gs.length&&!LST.g&&LST.sort==='n'&&!q;
+    $('#lbody').innerHTML=it.map(i=>(showG&&i.g!==pg?(pg=i.g,`<tr class="grow"><td colspan="${l.cols.length+1+(hasX?1:0)}">${esc(i.g)}</td></tr>`):'')+`<tr><td class="note">${i.n}</td>${l.cols.map(c=>`<td class="c-${c}${LST.hide[c]?' hid':''}">${esc(i[c]||'')}</td>`).join('')}${hasX?`<td><b class="xh x${Math.min(i.x,5)}">${i.x}</b></td>`:''}</tr>`).join('');
   };
   const reorder=()=>{ order=l.items.slice(); if(LST.sort==='x') order.sort((a,b)=>b.x-a.x||a.n-b.n); else if(LST.sort==='rand') order.sort(()=>Math.random()-.5); draw(); };
   $('#lq').oninput=e=>{ LST.q=e.target.value; draw(); };
+  if(gs.length) $('#lg').onchange=e=>{ LST.g=e.target.value; draw(); };
   if(hasX) $('#lx').onchange=e=>{ LST.x=e.target.value; draw(); };
   $('#ls').onchange=e=>{ LST.sort=e.target.value; reorder(); };
   app.querySelectorAll('[data-hide]').forEach(cb=>cb.onchange=()=>{ LST.hide[cb.dataset.hide]=cb.checked; draw(); });
@@ -326,6 +350,7 @@ function route(){
   else if(p[0]==='stats') viewStats();
   else if(p[0]==='tutu') viewTutu();
   else if(p[0]==='list') viewList(p[1]);
+  else if(p[0]==='kt') viewKT(p[1]);
   else viewHome();
 }
 let lastHash='';

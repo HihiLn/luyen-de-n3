@@ -1,0 +1,46 @@
+{
+ "title": "Đọc hiểu N3",
+ "desc": "Cấu trúc đề, chiến thuật làm bài, từ nối, mẫu câu hỏi và từ vựng hay gặp trong phần Đọc hiểu N3.",
+ "sections": [
+  {
+   "t": "Cấu trúc phần Đọc hiểu N3",
+   "h": "\n<p>Phần Đọc hiểu (読解) nằm chung bài thi với Ngữ pháp, tổng thời gian <b>70 phút</b> cho cả Ngữ pháp + Đọc hiểu. Gồm 4 dạng (問題4–7), khoảng 16 câu.</p>\n<table><tr><th>Dạng</th><th>Nội dung</th><th>Số câu</th><th>Thời gian nên dùng</th></tr>\n<tr><td>問題4 内容理解（短文）</td><td>4 đoạn ngắn ~150–200 chữ: thông báo, email, ghi chú, đoạn suy nghĩ. Mỗi đoạn 1 câu hỏi.</td><td>4</td><td>~3 phút/đoạn</td></tr>\n<tr><td>問題5 内容理解（中文）</td><td>2 đoạn vừa ~350 chữ: tùy bút, giải thích. Mỗi đoạn 3 câu hỏi.</td><td>6</td><td>~6–7 phút/đoạn</td></tr>\n<tr><td>問題6 内容理解（長文）</td><td>1 đoạn dài ~550 chữ, 4 câu hỏi (nghĩa gạch chân, lý do, ý chính tác giả).</td><td>4</td><td>~10 phút</td></tr>\n<tr><td>問題7 情報検索</td><td>Tờ thông tin (lịch, bảng giá, hướng dẫn đăng ký), 2 câu tìm thông tin theo điều kiện.</td><td>2</td><td>~6 phút</td></tr></table>\n<div class=\"tip\">💡 Làm Ngữ pháp trong khoảng 20–25 phút để dành ~45–50 phút cho Đọc hiểu. Đừng dừng quá lâu ở một câu; đánh dấu rồi quay lại.</div>"
+  },
+  {
+   "t": "Chiến thuật chung",
+   "h": "\n<h3>1. Đọc câu hỏi trước</h3><p>Đọc câu hỏi (và lướt các phương án) trước khi đọc bài để biết cần tìm thông tin gì: lý do? ý kiến tác giả? việc phải làm?</p>\n<h3>2. Tìm \"chìa khóa\" trong bài</h3><p>Đáp án thường nằm ở: câu ngay trước/sau phần gạch chân, câu sau từ nối đảo ý (しかし・でも・ところが), câu cuối đoạn (kết luận), câu có ～たい・～べきだ・～と思う (ý kiến tác giả).</p>\n<h3>3. Loại trừ phương án</h3><p>Các phương án sai thường: nói quá (全部・必ず・いつも khi bài chỉ nói 多い・ことがある), đúng một nửa, đảo chủ ngữ (người A làm thành người B), hoặc là thông tin đúng nhưng không trả lời câu hỏi.</p>\n<h3>4. Diễn đạt lại (言い換え)</h3><p>Đáp án đúng hiếm khi chép y nguyên câu trong bài, mà <b>diễn đạt lại bằng từ đồng nghĩa</b>. Ví dụ: bài viết 「受付に声をかける必要はありません」 → đáp án 「受付に言わなくてもいい」.</p>\n<div class=\"tip\">💡 Phương án dùng đúng nguyên văn từ ngữ trong bài nhưng sai ý là \"bẫy\" phổ biến nhất.</div>"
+  },
+  {
+   "t": "Từ nối (接続詞) – tín hiệu quan trọng",
+   "h": "\n<table><tr><th>Chức năng</th><th>Từ nối</th><th>Gợi ý khi đọc</th></tr>\n<tr><td>Đảo ý</td><td>しかし・でも・ところが・だが・けれども・それなのに</td><td>Ý quan trọng thường ở <b>sau</b> từ này.</td></tr>\n<tr><td>Kết quả – lý do</td><td>だから・そのため・それで・したがって・なぜなら（～からだ）</td><td>Câu hỏi 「なぜ」 → tìm quanh các từ này.</td></tr>\n<tr><td>Bổ sung</td><td>また・さらに・しかも・それに・そのうえ</td><td>Thêm thông tin cùng chiều.</td></tr>\n<tr><td>Tóm tắt – kết luận</td><td>つまり・要するに・このように・結局</td><td>Ý chính của đoạn/bài.</td></tr>\n<tr><td>Ví dụ</td><td>例えば・たとえば</td><td>Phía trước là ý khái quát cần nắm.</td></tr>\n<tr><td>Chuyển ý</td><td>ところで・さて・では</td><td>Sang chủ đề mới.</td></tr>\n<tr><td>Đối lập / so sánh</td><td>一方・それに対して・逆に</td><td>Hai ý được so sánh.</td></tr>\n<tr><td>Điều kiện / lưu ý</td><td>ただし・なお・もっとも</td><td>Ngoại lệ, chú ý – hay ra trong 問題7.</td></tr></table>"
+  },
+  {
+   "t": "Nhận biết ý kiến của tác giả",
+   "h": "\n<p>Câu hỏi 「筆者の考えに合うのはどれか」「筆者が言いたいことは何か」 rất thường gặp ở 問題5–6. Ý kiến tác giả thường nằm trong các mẫu:</p>\n<table><tr><th>Mẫu câu</th><th>Ý nghĩa</th></tr>\n<tr><td>～と思う／～と考える</td><td>Tôi nghĩ rằng ~</td></tr>\n<tr><td>～のではないだろうか／～のではないか</td><td>Chẳng phải là ~ sao (khẳng định nhẹ nhàng)</td></tr>\n<tr><td>～べきだ／～なければならない</td><td>Nên ~ / phải ~</td></tr>\n<tr><td>～ことが大切だ／重要だ／必要だ</td><td>Điều quan trọng là ~</td></tr>\n<tr><td>～たい／～てほしい</td><td>Muốn ~ / mong ai đó ~</td></tr>\n<tr><td>～に違いない／～はずだ</td><td>Chắc chắn ~</td></tr>\n<tr><td>～とは限らない／～わけではない</td><td>Không hẳn là ~ (phủ định một phần)</td></tr></table>\n<div class=\"tip\">💡 Câu cuối cùng của bài (hoặc đoạn cuối) thường chứa ý chính. Cẩn thận với ý kiến của <b>người khác</b> được trích (～と言われている／～という人もいる) – đó không phải ý tác giả.</div>"
+  },
+  {
+   "t": "Câu hỏi về phần gạch chân và từ chỉ thị",
+   "h": "\n<p>Dạng 「～とあるが、どういうことか」「それは何を指すか」:</p>\n<ul><li><b>こ／そ／あ</b>: これ・それ thường chỉ nội dung <b>ngay câu trước</b>. Thay thử đáp án vào chỗ それ xem câu có tự nhiên không.</li>\n<li>Phần gạch chân thường được <b>giải thích ở câu ngay sau</b> (hay bắt đầu bằng つまり・それは～からだ・～ということだ).</li>\n<li>Câu hỏi 「なぜ～か」: tìm ～から・～ため・～ので・～のだ quanh phần gạch chân.</li></ul>"
+  },
+  {
+   "t": "Dạng 問題4: văn bản ngắn (thông báo, email, ghi chú)",
+   "h": "\n<h3>Thông báo (お知らせ・案内)</h3><p>Chú ý: <b>日時</b> (ngày giờ), <b>場所</b> (địa điểm), <b>対象</b> (đối tượng), <b>持ち物</b> (đồ mang theo), <b>申し込み方法・締め切り</b>, <b>注意</b> (※, ただし, なお).</p>\n<h3>Email / thư</h3><p>Câu hỏi thường là: \"Người nhận phải làm gì?\" → tìm mẫu nhờ vả: ～てください・～ていただけませんか・～をお願いします・～ようにしてください・お知らせください. Phần đầu là chào hỏi, cảm ơn – ít khi là đáp án.</p>\n<h3>Ghi chú (メモ)</h3><p>Ai viết cho ai, việc cần làm trước/sau. Chú ý thứ tự thời gian: ～てから・～前に・～後で・まず・次に.</p>\n<table><tr><th>Từ hay gặp</th><th>Nghĩa</th></tr>\n<tr><td>受付</td><td>quầy tiếp tân</td></tr><tr><td>申し込み／申込書</td><td>đăng ký / đơn đăng ký</td></tr>\n<tr><td>締め切り</td><td>hạn chót</td></tr><tr><td>持ち物</td><td>đồ mang theo</td></tr>\n<tr><td>参加費</td><td>phí tham gia</td></tr><tr><td>先着順</td><td>ai đến trước được trước</td></tr>\n<tr><td>定員</td><td>số lượng tối đa</td></tr><tr><td>雨天中止</td><td>hủy nếu trời mưa</td></tr>\n<tr><td>延期</td><td>hoãn</td></tr><tr><td>変更</td><td>thay đổi</td></tr>\n<tr><td>至急</td><td>gấp</td></tr><tr><td>返信</td><td>trả lời (thư)</td></tr></table>"
+  },
+  {
+   "t": "Dạng 問題5–6: văn bản vừa và dài",
+   "h": "\n<ul><li>Đọc lướt toàn bài một lần, chú ý <b>đoạn đầu</b> (vấn đề đặt ra) và <b>đoạn cuối</b> (kết luận).</li>\n<li>Các câu hỏi thường theo <b>thứ tự</b> của bài: câu 1 ở đoạn đầu, câu cuối hỏi ý chính toàn bài.</li>\n<li>Với tùy bút (エッセイ): tác giả kể trải nghiệm → rút ra suy nghĩ. Đáp án ý chính là phần suy nghĩ, không phải chi tiết câu chuyện.</li>\n<li>Với bài giải thích (説明文): nắm khái niệm được định nghĩa (～とは／～というのは) và kết quả nghiên cứu (研究によると／調査の結果).</li>\n<li>Dạng chọn câu điền vào chỗ （　）: đọc câu trước và sau, chú ý từ nối và ý đối lập.</li></ul>"
+  },
+  {
+   "t": "Dạng 問題7: tìm thông tin (情報検索)",
+   "h": "\n<ol><li><b>Đọc câu hỏi trước</b>, gạch chân các điều kiện: ngày, giờ, tuổi, số người, ngân sách, trình độ, có/không có kinh nghiệm…</li>\n<li>Dùng điều kiện để <b>loại dần</b> các hàng trong bảng.</li>\n<li>Đọc kỹ phần <b>※・ただし・なお・注意</b> ở cuối tờ thông tin – đáp án hay bị thay đổi bởi các ghi chú này (ví dụ: giảm giá cho học sinh, hạn đăng ký khác nhau, cần đặt trước).</li>\n<li>Tính toán cẩn thận tiền và ngày (曜日, 締め切り「～まで」 là tính cả ngày đó).</li></ol>\n<table><tr><th>Từ hay gặp</th><th>Nghĩa</th></tr>\n<tr><td>対象</td><td>đối tượng</td></tr><tr><td>初級・中級・上級</td><td>sơ cấp / trung cấp / cao cấp</td></tr>\n<tr><td>料金・受講料</td><td>phí / học phí</td></tr><tr><td>割引</td><td>giảm giá</td></tr>\n<tr><td>期間</td><td>thời gian (từ… đến…)</td></tr><tr><td>定員になり次第締め切ります</td><td>đủ người là dừng nhận</td></tr>\n<tr><td>窓口</td><td>quầy</td></tr><tr><td>キャンセル待ち</td><td>chờ suất hủy</td></tr>\n<tr><td>平日／土日祝</td><td>ngày thường / thứ 7, CN, ngày lễ</td></tr><tr><td>～以上・～未満</td><td>từ ~ trở lên / dưới ~</td></tr></table>"
+  },
+  {
+   "t": "Các mẫu câu hỏi thường gặp",
+   "h": "\n<table><tr><th>Câu hỏi</th><th>Nghĩa / cách tìm</th></tr>\n<tr><td>筆者の考えに合うのはどれか</td><td>Phù hợp với suy nghĩ tác giả → tìm câu ý kiến (～と思う, ～べきだ), thường ở cuối bài.</td></tr>\n<tr><td>～とあるが、それはなぜか</td><td>Lý do → tìm ～から・～ため quanh chỗ gạch chân.</td></tr>\n<tr><td>～とあるが、どういうことか</td><td>Giải thích → câu ngay sau (つまり…).</td></tr>\n<tr><td>それは何を指しているか</td><td>Từ chỉ thị → câu ngay trước.</td></tr>\n<tr><td>～さんは、まず何をしなければならないか</td><td>Việc phải làm đầu tiên → chú ý thứ tự và điều kiện.</td></tr>\n<tr><td>この文章のテーマは何か／言いたいことは何か</td><td>Chủ đề / ý chính → đoạn đầu + đoạn cuối.</td></tr>\n<tr><td>（　）に入るものはどれか</td><td>Điền vào chỗ trống → mạch logic trước–sau.</td></tr>\n<tr><td>内容と合っているものはどれか</td><td>Đối chiếu từng phương án với bài, loại phương án nói quá hoặc sai chi tiết.</td></tr></table>"
+  },
+  {
+   "t": "Cách luyện đọc hiệu quả",
+   "h": "\n<ul><li>Mỗi ngày đọc 1–2 bài ngắn (thông báo, tin tức NHK Easy, bài trong đề cũ), bấm giờ.</li>\n<li>Sau khi làm, tự giải thích vì sao đáp án đúng – gạch chân câu trong bài làm căn cứ.</li>\n<li>Ghi lại từ mới theo chủ đề (môi trường, công việc, sức khỏe…) – các chủ đề này lặp lại nhiều trong đề N3.</li>\n<li>Luyện đọc theo cụm ý (đọc cả cụm 「～によると」「～ということだ」) thay vì từng chữ.</li>\n<li>Làm lại các đề Đọc hiểu trên web này ở chế độ <b>Thi thử</b> để quen áp lực thời gian.</li></ul>"
+  }
+ ]
+}
