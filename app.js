@@ -206,13 +206,13 @@ function bindExam(ex,sec){
     akp.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>{ const el=document.getElementById('q-'+b.dataset.jump); if(el) el.scrollIntoView({behavior:'smooth',block:'center'}); });
   };
 }
-function bindQuestions(root,inReview){
+function bindQuestions(root,inReview,onAns){
   root.querySelectorAll('.q').forEach(card=>{
     const q=findQ(card.dataset.qid); if(!q) return;
     card.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
       const sel=+b.dataset.i;
       if(!inReview && S.settings.mode==='test'){ testDraft[q.id]=sel; card.querySelectorAll('.opt').forEach(x=>x.classList.toggle('sel',x===b)); return; }
-      record(q,sel,inReview);
+      record(q,sel,inReview); if(onAns) onAns(q);
       card.outerHTML=qCard(q,{sel,revealed:true},{from:inReview});
       const nc=root.querySelector('#q-'+cssId(q.id)); bindOne(nc,q,inReview);
       if(inReview) updateReviewCount();
@@ -273,9 +273,9 @@ function viewStats(){
   INDEX.filter(e=>e.ready).forEach(e=>{ h+=`<tr><td><a href="#/exam/${e.id}">${esc(e.title)}</a></td>`+SECS.map(s=>{ const tot=(e.counts||{})[s.key]||0; const st=secStat(e.id,s.key); return `<td>${st.done?`${st.right}/${tot} <span class="note">(${Math.round(st.right/tot*100)}%)</span>`:'—'}</td>`; }).join('')+'</tr>'; });
   h+='</table><div class="btnrow" style="margin-top:18px"><button class="btn" id="exportBtn">Xuất tiến độ (sao lưu)</button><button class="btn" id="importBtn">Nhập tiến độ</button><button class="btn" id="wipeBtn">Xoá toàn bộ tiến độ</button></div><p class="note">Tiến độ lưu trong trình duyệt này (localStorage). Dùng “Xuất” để sao lưu hoặc chuyển sang máy khác.</p>';
   app.innerHTML=h;
-  $('#exportBtn').onclick=()=>{ const b=new Blob([JSON.stringify(S)],{type:'application/json'}); const a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download='n3-tien-do.json'; a.click(); };
-  $('#importBtn').onclick=()=>{ const i=document.createElement('input'); i.type='file'; i.accept='.json'; i.onchange=()=>{ const r=new FileReader(); r.onload=()=>{ try{ S=Object.assign(load(),JSON.parse(r.result)); save(); viewStats(); }catch(e){ alert('File không hợp lệ'); } }; r.readAsText(i.files[0]); }; i.click(); };
-  $('#wipeBtn').onclick=()=>{ if(confirm('Xoá toàn bộ tiến độ và danh sách câu sai? Không thể hoàn tác.')){ S=load(); S.answers={};S.wrong={};S.fixed={}; save(); viewStats(); } };
+  $('#exportBtn').onclick=()=>{ const b=new Blob([JSON.stringify(Object.assign({},S,window.N3Luyen?{luyen:N3Luyen.export()}:{}))],{type:'application/json'}); const a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download='n3-tien-do.json'; a.click(); };
+  $('#importBtn').onclick=()=>{ const i=document.createElement('input'); i.type='file'; i.accept='.json'; i.onchange=()=>{ const r=new FileReader(); r.onload=()=>{ try{ const o=JSON.parse(r.result); if(o.luyen&&window.N3Luyen) N3Luyen.import(o.luyen); delete o.luyen; S=Object.assign(load(),o); save(); viewStats(); }catch(e){ alert('File không hợp lệ'); } }; r.readAsText(i.files[0]); }; i.click(); };
+  $('#wipeBtn').onclick=()=>{ if(confirm('Xoá toàn bộ tiến độ (gồm cả flashcard) và danh sách câu sai? Không thể hoàn tác.')){ S=load(); S.answers={};S.wrong={};S.fixed={}; if(window.N3Luyen) N3Luyen.wipe(); save(); viewStats(); } };
 }
 
 
@@ -290,7 +290,7 @@ function viewTutu(){
 }
 const LCOL={w:'Từ',hv:'Hán Việt',r:'Cách đọc',s:'Đồng nghĩa',m:'Nghĩa',k:'Âm On / Kun',e:'Ví dụ'};
 let LST={q:'',hide:{},x:0,sort:'n',g:''}, LSTid='';
-function loadKT(){ if(window.N3_KT) return Promise.resolve(window.N3_KT); return new Promise((res,rej)=>{ const s=document.createElement('script'); s.src='data/kienthuc.js?v='+(window.N3_KT_V||1); s.onload=()=>res(window.N3_KT); s.onerror=()=>rej(new Error('Không tải được dữ liệu Kiến thức')); document.head.appendChild(s); }); }
+function loadKT(){ if(window.N3_KT) return Promise.resolve(window.N3_KT); return new Promise((res,rej)=>{ const s=document.createElement('script'); s.src='data/kienthuc.js?v='+(window.N3_KT_V||2); s.onload=()=>res(window.N3_KT); s.onerror=()=>rej(new Error('Không tải được dữ liệu Kiến thức')); document.head.appendChild(s); }); }
 async function viewKT(sub){
   setNav('kt'); setAudio(null);
   app.innerHTML='<p class="sub">Đang tải…</p>';
@@ -343,7 +343,9 @@ function viewList(id,K){
 }
 
 /* ---------- router & toggles ---------- */
+const API={app,audio,esc,jaHTML,loadExam,allQs,qCard,bindQuestions,setAudio,setNav,loadKT,INDEX,S:()=>S};
 function route(){
+  if(window.N3Luyen) N3Luyen.leave();
   const p=location.hash.replace(/^#\/?/,'').split('/');
   if(p[0]==='exam') viewExam(p[1],p[2]);
   else if(p[0]==='review') viewReview();
@@ -351,6 +353,7 @@ function route(){
   else if(p[0]==='tutu') viewTutu();
   else if(p[0]==='list') viewList(p[1]);
   else if(p[0]==='kt') viewKT(p[1]);
+  else if(p[0]==='luyen'&&window.N3Luyen) N3Luyen.view(p.slice(1),API);
   else viewHome();
 }
 let lastHash='';

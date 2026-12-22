@@ -176,3 +176,38 @@ table.t th{background:var(--bg);color:var(--muted);font-weight:700}
 .ktsec th{background:var(--blue-soft)}
 .ktsec .jp,.ktsec td:first-child{font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
 .ktsec .tip{background:var(--hl);border-radius:8px;padding:8px 12px;margin:8px 0}
+
+/* Luyện tập */
+.jp{font-family:var(--jp)}
+.lu-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:12px 0}
+.lu-f{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:14px}
+.lu-f>span:first-child{min-width:110px;font-weight:600}
+.lu-f .seg{flex-wrap:wrap}
+.lu-f select{padding:7px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card);max-width:100%}
+.lu-go{padding:10px 28px;font-size:16px}
+.lu-bar{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:var(--muted);margin:10px 0}
+.lu-bar .bar{flex:1}
+.lu-card{background:var(--card);border:1px solid var(--line);border-radius:16px;min-height:300px;padding:28px 20px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.lu-card.open{cursor:default}
+.lu-card hr{width:100%;border:0;border-top:1px dashed var(--line);margin:6px 0}
+.lu-big{font-size:42px;line-height:1.5;text-align:center}
+.lu-mid{font-size:25px;line-height:1.6;text-align:center;font-weight:600}
+.lu-sen{font-size:20px;line-height:2.1}
+.lu-r{font-size:20px}.lu-m{font-size:20px;font-weight:600}.lu-hv{font-weight:800;color:var(--accent);letter-spacing:.05em}
+.lu-e{font-size:16px;line-height:2}
+.lu-e .note{margin:0}
+.lu-act{display:flex;justify-content:center;gap:12px;margin:16px 0}
+.lu-act .btn{padding:11px 24px;font-size:16px;min-width:130px}
+.lu-no{border-color:var(--bad);color:var(--bad)}.lu-yes{border-color:var(--ok);color:var(--ok)}
+.lu-spk{display:inline-flex;gap:4px;vertical-align:middle}
+.lu-listen{text-align:center;padding:14px 0}.lu-listen .playq{font-size:18px;padding:10px 20px}
+.lu-q .note{text-align:center;margin:0 0 6px}
+.lu-q .ex .note,.q .ex .note{text-align:left;display:inline}
+.lu-q textarea{width:100%;font:inherit;font-family:var(--jp);font-size:18px;padding:10px;border:1px solid var(--line);border-radius:10px}
+.lu-typed{margin:8px 0;font-size:16px}
+.lu-match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lu-match>div{display:flex;flex-direction:column;gap:8px}
+.lu-match .opt{min-height:56px;align-items:center;line-height:1.4;font-size:18px;flex:1;background:var(--card)}
+.lu-match .lu-vi{font-family:var(--ui);font-size:15px}
+.lu-stat{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+@media (max-width:640px){nav{overflow-x:auto;flex-basis:100%;scrollbar-width:none}nav a{white-space:nowrap;padding:6px 9px;font-size:15px}.lu-big{font-size:36px}.lu-act .btn{flex:1;min-width:0}}

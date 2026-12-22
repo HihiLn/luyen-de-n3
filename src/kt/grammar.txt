@@ -8,8 +8,8 @@ Vる / N の + 最中に|Đúng lúc đang ~ (thì xảy ra chuyện)|会議の�
 Vる / N の + たびに|Mỗi lần ~ là|この歌を聞くたびに、故郷を思い出す。 → Mỗi lần nghe bài hát này tôi lại nhớ quê.
 Vて + 以来|Kể từ khi ~ (đến nay)|日本に来て以来、一度も国に帰っていない。 → Từ khi sang Nhật, tôi chưa về nước lần nào.
 Vて + からでないと / からでなければ|Nếu chưa ~ thì không thể …|お金を払ってからでないと、入れません。 → Chưa trả tiền thì không vào được.
-Vた / N の + とたん（に）|Vừa ~ thì ngay lập tức (bất ngờ)|立ち上がったとたん、頭が痛くなった。 → Vừa đứng dậy thì bị đau đầu.
-Vる / N の + 際（に）|Khi ~ (trang trọng)|お降りの際は、お忘れ物のないようにご注意ください。 → Khi xuống xe xin chú ý đừng để quên đồ.
+Vた + とたん（に）|Vừa ~ thì ngay lập tức (bất ngờ)|立ち上がったとたん、頭が痛くなった。 → Vừa đứng dậy thì bị đau đầu.
+Vる / Vた / N の + 際（に）|Khi ~ (trang trọng)|お降りの際は、お忘れ物のないようにご注意ください。 → Khi xuống xe xin chú ý đừng để quên đồ.
 N + において / における|Tại, trong (nơi chốn, lĩnh vực – trang trọng)|会議は第一会議室において行われます。 → Cuộc họp được tổ chức tại phòng họp số 1.
 N + にわたって / にわたる|Suốt, trải dài (phạm vi thời gian, không gian)|工事は3か月にわたって行われた。 → Công trình kéo dài suốt 3 tháng.
 Vる / N の + 前に / Vた / N の + 後で|Trước khi ~ / Sau khi ~|寝る前に歯をみがく。 → Đánh răng trước khi ngủ.
@@ -24,8 +24,8 @@ N + のせいで / せいだ|Tại ~, do ~ (kết quả xấu)|雨のせいで�
 N + によって / による|Do ~, bởi ~ (nguyên nhân / tác giả của bị động)|この絵はピカソによって描かれた。 → Bức tranh này được vẽ bởi Picasso. ;; 地震による被害 → thiệt hại do động đất
 Thể thường + ため（に）|Vì ~ (nguyên nhân, trang trọng)|大雪のため、電車が止まっています。 → Vì tuyết lớn nên tàu điện đang dừng.
 Thể thường + から / ので|Vì ~ (から chủ quan; ので khách quan, lịch sự)|明日は休みなので、ゆっくり寝られる。 → Mai được nghỉ nên có thể ngủ thoải mái.
-Thể thường + おかげで / せいか|Có lẽ vì ~ (không chắc chắn)|年のせいか、最近疲れやすい。 → Có lẽ do tuổi tác mà dạo này dễ mệt.
-Vる / Vた / N の + 結果|Kết quả của ~ là|話し合った結果、計画を変更することになった。 → Kết quả bàn bạc là thay đổi kế hoạch.
+Thể thường / N の + せいか|Có lẽ vì ~ (không chắc chắn)|年のせいか、最近疲れやすい。 → Có lẽ do tuổi tác mà dạo này dễ mệt.
+Vた / N の + 結果|Kết quả của ~ là|話し合った結果、計画を変更することになった。 → Kết quả bàn bạc là thay đổi kế hoạch.
 Thể thường + ことから|Từ việc ~ (căn cứ, nguồn gốc tên gọi)|形が富士山に似ていることから、この名前がついた。 → Vì hình dáng giống núi Phú Sĩ nên có tên này.
 Vて / Aくて / Aで / Nで|Vì ~ nên (cảm xúc, khả năng – vế sau không phải ý chí)|ニュースを聞いて、びっくりした。 → Nghe tin tức tôi đã giật mình.
 Vる / Vた / N の + あまり|Vì quá ~ nên|うれしさのあまり、泣いてしまった。 → Vì quá vui mà tôi đã khóc.
@@ -43,7 +43,7 @@ Vる + と|Hễ ~ thì (tất yếu, thói quen)|春になると、桜が咲く�
 Vば + Vる + ほど|Càng ~ càng|考えれば考えるほど、わからなくなる。 → Càng nghĩ càng không hiểu.
 Vない / Aくない / Nでない + 限り|Chừng nào chưa ~ thì không|諦めない限り、チャンスはある。 → Chừng nào chưa bỏ cuộc thì vẫn còn cơ hội.
 Vなければ / Vないと + ~ない|Nếu không ~ thì không|予約しなければ、入れません。 → Nếu không đặt trước thì không vào được.
-もし / たとえ + Vても|Giả sử / dù cho ~ đi nữa|たとえ雨が降っても、試合は行われる。 → Dù trời mưa trận đấu vẫn diễn ra.
+たとえ + Vても|Dù cho ~ đi nữa|たとえ雨が降っても、試合は行われる。 → Dù trời mưa trận đấu vẫn diễn ra.
 Vて / Aくて / Nで + も|Dù ~ cũng|いくら説明しても、彼はわかってくれない。 → Giải thích bao nhiêu anh ấy cũng không hiểu.
 Thể thường + としたら / とすれば|Giả sử là ~ thì|もし宝くじが当たったとしたら、何に使いますか。 → Giả sử trúng xổ số thì bạn dùng vào việc gì?
 N + 次第で / 次第だ|Tùy vào ~|結果次第で、計画を変える。 → Tùy vào kết quả mà thay đổi kế hoạch.
@@ -55,7 +55,7 @@ Thể thường + けれど（も） / が|Nhưng|この店は安いけれど、
 Thể thường + ものの|Tuy ~ nhưng (kết quả không như mong đợi)|免許は取ったものの、運転する機会がない。 → Tuy đã lấy bằng nhưng không có dịp lái.
 N + にもかかわらず|Mặc dù ~ (trang trọng)|雨にもかかわらず、たくさんの人が来た。 → Mặc dù mưa nhưng rất nhiều người đã đến.
 Vる / Aい / N の + 反面|Mặt khác, ngược lại|この仕事は大変な反面、やりがいがある。 → Công việc này vất vả nhưng mặt khác lại đáng làm.
-N + に対して|Trái với ~ / đối với ~|兄は背が高いのに対して、弟は低い。 → Anh thì cao, trái lại em thì thấp.
+Thể thường + のに対して / N + に対して|Trái với ~, trong khi ~ thì (đối lập)|兄は背が高いのに対して、弟は低い。 → Anh thì cao, trái lại em thì thấp.
 Thể thường + かわりに|Thay vì ~ / bù lại ~|今日は休むかわりに、明日2倍働く。 → Hôm nay nghỉ, bù lại mai làm gấp đôi.
 N + の + 代わりに|Thay cho N|部長の代わりに、私が会議に出た。 → Tôi đi họp thay trưởng phòng.
 # 6. Phỏng đoán – truyền đạt
@@ -163,7 +163,7 @@ N + をはじめ（として）|Tiêu biểu là ~, trước tiên là ~|東京�
 N + を通じて / を通して|Thông qua ~ / suốt ~|インターネットを通じて、世界中の人と話せる。 → Qua Internet có thể nói chuyện với người khắp thế giới.
 N + に沿って / に沿った|Dọc theo ~ / theo đúng ~|川に沿って桜の木が並んでいる。 → Hàng cây anh đào chạy dọc theo con sông.
 N + にかけて|Từ ~ đến ~ (khoảng thời gian, vùng)|今夜から明日の朝にかけて、雨が降るでしょう。 → Từ tối nay đến sáng mai chắc sẽ mưa.
-N + から N + まで / N1 から N2 にかけて|Từ … đến …|東京から大阪まで新幹線で行く。 → Đi Shinkansen từ Tokyo đến Osaka.
+N1 から N2 まで|Từ … đến …|東京から大阪まで新幹線で行く。 → Đi Shinkansen từ Tokyo đến Osaka.
 N + に加えて|Thêm vào ~, ngoài ~ ra còn|雨に加えて、風も強くなってきた。 → Ngoài mưa ra gió cũng mạnh lên.
 N + をもとに（して）|Dựa trên ~|この映画は事実をもとに作られた。 → Bộ phim này được làm dựa trên sự thật.
 N + に基づいて|Căn cứ vào ~|調査結果に基づいて、計画を立てる。 → Lập kế hoạch căn cứ vào kết quả điều tra.
@@ -183,8 +183,8 @@ Thể thường + わけだ|Thảo nào / tức là ~ (kết luận hợp lý)|�
 Thể thường + わけではない|Không hẳn là ~|嫌いなわけではないが、あまり食べない。 → Không hẳn là ghét nhưng tôi ít ăn.
 Thể thường + わけがない|Không đời nào ~|こんな難しい問題、子どもにできるわけがない。 → Bài khó thế này trẻ con không đời nào làm được.
 Thể thường + のだ / んです|Giải thích, nhấn mạnh lý do|どうしたんですか。 ― 頭が痛いんです。 → Bạn sao vậy? – Tôi bị đau đầu.
-Thể thường + ものだ|Lẽ đương nhiên ~ / hồi xưa thường ~ (Vた ものだ)|子どものころ、よくこの川で泳いだものだ。 → Hồi nhỏ tôi thường bơi ở con sông này.
-Thể thường + ことだ|Nên ~ (lời khuyên)|上手になりたければ、毎日練習することだ。 → Muốn giỏi thì nên luyện tập mỗi ngày.
+Vる / Vた + ものだ|Lẽ đương nhiên ~ / hồi xưa thường ~ (Vた ものだ)|子どものころ、よくこの川で泳いだものだ。 → Hồi nhỏ tôi thường bơi ở con sông này.
+Vる / Vない + ことだ|Nên ~ (lời khuyên)|上手になりたければ、毎日練習することだ。 → Muốn giỏi thì nên luyện tập mỗi ngày.
 Thể thường + ことか|Biết bao ~ (cảm thán)|合格の知らせを聞いて、どんなにうれしかったことか。 → Nghe tin đỗ, tôi vui biết bao nhiêu.
 Thể thường + ところを見ると|Nhìn vào việc ~ thì (suy đoán)|笑っているところを見ると、いいことがあったようだ。 → Nhìn cái cách anh ấy cười thì hình như có chuyện vui.
 Thể thường + かどうか / Từ nghi vấn + か|Có ~ hay không / câu hỏi lồng|明日来られるかどうか、教えてください。 → Hãy cho tôi biết mai bạn có đến được không.
@@ -197,7 +197,6 @@ N + も N + も|Cả … cả …|兄も姉も医者だ。 → Cả anh và ch�
 N + とか N + とか|Nào là … nào là … (văn nói)|休みの日はテニスとか水泳とかをする。 → Ngày nghỉ tôi chơi tennis, bơi lội…
 N + だけでなく / ばかりでなく + N + も|Không chỉ ~ mà cả ~|彼は英語だけでなく、中国語も話せる。 → Anh ấy không chỉ nói tiếng Anh mà cả tiếng Trung.
 N + はもちろん|~ là đương nhiên, ngay cả…|この歌は子どもはもちろん、大人にも人気がある。 → Bài hát này trẻ em thì đương nhiên, người lớn cũng thích.
-N + をはじめ|Tiêu biểu là ~ (liệt kê)|日本には富士山をはじめ、美しい山が多い。 → Nhật có nhiều núi đẹp, tiêu biểu là núi Phú Sĩ.
 Vる / N の + 一方で|Mặt khác, trong khi ~|都会は便利な一方で、ストレスも多い。 → Thành phố tiện lợi nhưng mặt khác cũng nhiều căng thẳng.
 Vます + たて|Vừa mới ~ (tươi, mới)|焼きたてのパンはおいしい。 → Bánh mì vừa nướng xong rất ngon.
 Vる + しかない|Chỉ còn cách ~|電車がないから、歩いて帰るしかない。 → Không còn tàu nên chỉ còn cách đi bộ về.
@@ -208,8 +207,8 @@ Vます + ようがない|Không có cách nào ~|住所がわからないので
 Vる / Vた + 上に|Không những ~ mà còn|この部屋は狭い上に、家賃が高い。 → Căn phòng này đã chật lại còn đắt.
 Vた + 上で / N の + 上で|Sau khi ~ rồi mới|よく考えた上で、決めてください。 → Hãy suy nghĩ kỹ rồi mới quyết định.
 Vる + 上で|Trong việc ~, khi ~ (điểm quan trọng)|外国語を学ぶ上で、辞書は欠かせない。 → Khi học ngoại ngữ, từ điển là không thể thiếu.
-Vる + わりに / N の + わりに|So với ~ thì (khác với mong đợi)|この店は値段のわりにおいしい。 → So với giá thì quán này khá ngon.
-Vる + ばかりだ|Chỉ toàn ~ (ngày càng xấu đi)|病気は悪くなるばかりだ。 → Bệnh chỉ ngày càng nặng thêm.
+Thể thường / N の + わりに|So với ~ thì (khác với mong đợi)|この店は値段のわりにおいしい。 → So với giá thì quán này khá ngon.
+Vる + ばかりだ|Cứ ngày càng ~ (xấu đi)|病気は悪くなるばかりだ。 → Bệnh chỉ ngày càng nặng thêm.
 Nghi vấn từ + Vても|Dù ~ thế nào đi nữa|何度読んでも、意味がわからない。 → Đọc bao nhiêu lần cũng không hiểu.
 Vる / N の + ついでに|Nhân tiện ~|買い物のついでに、郵便局に寄った。 → Nhân tiện đi mua sắm, tôi ghé bưu điện.
 N + がする|Có (mùi, vị, âm thanh, cảm giác)|いいにおいがする。 → Có mùi thơm. ;; 変な音がする。 → Có tiếng lạ.

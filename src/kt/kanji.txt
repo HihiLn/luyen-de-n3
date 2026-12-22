@@ -1,7 +1,4 @@
 # Con người – cơ thể – sức khỏe
-政|CHÍNH|セイ / まつりごと|chính trị|政治（せいじ）chính trị; 政府（せいふ）chính phủ
-治|TRỊ|ジ、チ / おさ-める、なお-る、なお-す|cai trị; chữa trị|治療（ちりょう）điều trị; 治る（なおる）khỏi bệnh
-際|TẾ|サイ / きわ|giao tế; bên cạnh|国際（こくさい）quốc tế; 実際（じっさい）thực tế
 身|THÂN|シン / み|thân thể|身長（しんちょう）chiều cao; 自身（じしん）bản thân
 頭|ĐẦU|トウ、ズ / あたま|cái đầu|頭痛（ずつう）đau đầu; 先頭（せんとう）dẫn đầu
 顔|NHAN|ガン / かお|khuôn mặt|笑顔（えがお）nụ cười; 顔色（かおいろ）sắc mặt
@@ -32,6 +29,9 @@
 傷|THƯƠNG|ショウ / きず|vết thương|傷（きず）vết thương; 負傷（ふしょう）bị thương
 怪|QUÁI|カイ / あや-しい|kì lạ; bị thương|怪我（けが）bị thương; 怪しい（あやしい）đáng ngờ
 # Gia đình – quan hệ – xã hội
+政|CHÍNH|セイ / まつりごと|chính trị|政治（せいじ）chính trị; 政府（せいふ）chính phủ
+治|TRỊ|ジ、チ / おさ-める、なお-る、なお-す|cai trị; chữa trị|治療（ちりょう）điều trị; 治る（なおる）khỏi bệnh
+際|TẾ|サイ / きわ|giao tế; bên cạnh|国際（こくさい）quốc tế; 実際（じっさい）thực tế
 祖|TỔ|ソ|tổ tiên, ông bà|祖父（そふ）ông; 祖母（そぼ）bà
 婚|HÔN|コン|hôn nhân|結婚（けっこん）kết hôn; 離婚（りこん）ly hôn
 夫|PHU|フ、フウ / おっと|chồng|夫婦（ふうふ）vợ chồng; 夫（おっと）chồng
